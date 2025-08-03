@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ブラウザメモ帳 | 利用方法</title>
+    <!-- favicon -->
+    <link
+      rel="shortcut icon"
+      href="images/favicon_manual.png"
+      type="image/x-icon"
+    />
+    <!-- Bootstrap Icons-CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <!-- Load the separated CSS files -->
+    <link rel="stylesheet" href="./styles/base.css" />
+    <link rel="stylesheet" href="./styles/editor.css" />
+    <link rel="stylesheet" href="./styles/responsive.css" />
+    <!-- style -->
+    <style>
+        footer {
+            text-align: center;
+            padding: 20px; 
+            font-size: 0.9em; 
+            color: #888; 
+            border-top: 1px solid #ddd; 
+            margin-top: 40px;
+        }
+        a {
+            text-decoration: none;
+            color: #fff;
+            background-color: #007bff;
+            padding: 10px 20px; 
+            border-radius: 4px; 
+            transition: background-color 0.2s ease, transform 0.1s ease; 
+            display: inline-block;
+        }
+    </style>
+  </head>
+  <body>
+    <!-- header start -->
+    <header class="header">
+      <div class="header-container">
+        <h1 class="app-title">ブラウザメモ帳 | 利用方法</h1>
+        <nav class="nav-links">
+          <a href="index.html" class="nav-button">
+            <i class="bi bi-house-fill"></i>
+            <span class="button-text">ホーム</span>
+          </a>
+          </button>
+        </nav>
+      </div>
+    </header>
+    <!-- header end -->
+    <main class="editor-container">
+      <div class="setting-controls">
+        <h2>ご利用の注意</h2>
+        <ol>
+            <li><p><strong>このメモ帳には送信機能などはありません。しかし、情報漏洩の観点から機密情報やパスワードなどの内容は書き込まないようご注意ください。</strong></p></li>
+            <li><p><strong>本ツールの作成には生成AIを活用しています。機能確認は行っておりますが、意図しない動作をする可能性があります。お問い合わせの方よりお知らせいただけますと幸いです。</strong></p></li>
+            <li><p><strong>予告なく機能の変更や削除を行う場合があります。ご了承ください。</strong></p></li>
+        </ol>
+      </div>
+      <br>
+      <br>
+      <div class="how-to-section">
+        <h3>利用方法</h3>
+            <p>
+                ブラウザメモ帳をご利用くださいましてありがとうございます。このメモ帳はテキストの編集、保存がサクッとできるツールです。
+            </p>
+            <p>ちょっとした考えごとを書き込んだり、グッと来た文章のコピー&ペーストなど、皆様の用途に合わせてご活用ください。</p>
+            <br>
+        <h4><i class="bi bi-pencil"></i> テキストの入力と編集</h4>
+        <p>
+          テキストエリアに書き込めます。入力した文字数は右下にある文字数カウンターに表示されます。
+        </p>
+      </div>
+
+      <div class="how-to-section">
+        <h4><i class="bi bi-gear"></i> 設定の変更</h4>
+        <ul>
+          <li>
+            <strong>フォントサイズ:</strong>
+            ヘッダーにあるドロップダウンから、お好みのフォントサイズに変更できます。
+          </li>
+          <li>
+            <strong>テーマ切り替え:</strong>
+            ライトモード・ダークモードのボタンを押すと、画面表示を切り替えられます。
+          </li>
+        </ul>
+      </div>
+
+      <div class="how-to-section">
+        <h4><i class="bi bi-save"></i> ファイルの保存</h4>
+        <ul>
+          <li>
+            <strong>保存:</strong>
+            「保存」ボタンを押すと、編集中のテキストを、.txtファイルとしてダウンロードできます。
+          </li>
+          <li>
+            <strong>保存されるファイル名:
+            </strong>
+            デフォルトでは日付+保存した時刻の形式で名前がつきます。任意のファイル名をつけて「保存」ボタンを押してください。
+          </li>
+        </ul>
+      </div>
+
+            <div class="how-to-section">
+        <h4><i class="bi bi-bookmark-check"></i> 自動保存機能</h4>
+        <p>
+          自動保存をオンにすると、入力した内容がブラウザに自動で保存されます。ページを閉じても、次回開いたときに続きから編集できます。
+        </p>
+      </div>
+
+      <div class="how-to-section">
+        <h4><i class="bi bi-arrow-counterclockwise"></i> 元に戻す・やり直す</h4>
+        <p>
+          「元に戻す」や「やり直す」ボタンで、Undo/Redo機能を使うことができます。ショートカットキーも使用可能です。
+        </p>
+        <ul>
+          <li>
+            <strong>元に戻す:</strong> Ctrl + Z (Windows) または Cmd + Z
+            (Mac)
+          </li>
+          <li>
+            <strong>やり直す:</strong> Ctrl + Y (Windows) または Cmd + Y
+            (Mac)
+          </li>
+        </ul>
+      </div>
+
+    </main>
+
+    <footer class="footer">
+      <div class="contact-section">
+        <h4 class="contact-title">お問い合わせ</h4>
+        <p class="contact-text">
+          ご意見、ご要望など、お気軽にお問い合わせください。
+        </p>
+        <p class="contact-info">
+          メールアドレス:
+          <a href="mailto:moshimizu7260@gmail.com" class="contact-link"
+            >moshimizu7260@gmail.com</a
+          >
+        </p>
+      </div>
+    </footer>
+    <script type="module" src="scripts/main.js"></script>
+  </body>
+</html>

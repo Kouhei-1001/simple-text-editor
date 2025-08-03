@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ブラウザメモ帳</title>
+    <meta
+      name="description"
+      content="ブラウザで動作するシンプルなメモ帳です。送信機能などは無いので気軽にご利用いただけます。テキスト作成、編集、保存ができます。"
+    />
+    <!-- favicon -->
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon" />
+    <!-- Bootstrap Icons-CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <!-- Load CSS files -->
+    <link rel="stylesheet" href="./styles/base.css" />
+    <link rel="stylesheet" href="./styles/editor.css" />
+    <link rel="stylesheet" href="./styles/responsive.css" />
+  </head>
+  <!-- body start-->
+  <body>
+    <!-- header start -->
+    <header class="header">
+      <div class="header-container">
+        <h1 class="app-title">ブラウザメモ帳</h1>
+        <nav class="nav-links">
+          <label for="fontSize"
+            ><i class="bi bi-type" style="font-size: 1.5em"></i
+          ></label>
+          <select id="fontSize">
+            <option value="14px">小(14px)</option>
+            <option value="16px" selected>中(16px)</option>
+            <option value="18px">大(18px)</option>
+            <option value="20px">特大(20px)</option>
+          </select>
+          <button id="toggleTheme">
+            <i class="bi bi-sun-fill"></i
+            ><span class="button-text">ライトモード</span>
+          </button>
+          <button id="howToUseButton">
+            <a href="howtouse.html">
+              <i class="bi bi-book"></i
+              ><span class="button-text">利用方法</span>
+            </a>
+          </button>
+        </nav>
+      </div>
+    </header>
+    <!-- header end -->
+    <!-- main start -->
+    <div class="editor-container">
+      <textarea
+        placeholder="ここにテキストを入力してください..."
+        id="editor"
+      ></textarea>
+      <div class="textarea-wrapper">
+        <div id="wordCountContainer">
+          <i class="bi bi-pencil-fill"></i>
+          <p id="wordCount">文字数: 0</p>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="auto-save-toggle">
+          <input
+            type="checkbox"
+            id="autoSaveToggle"
+            class="auto-save-checkbox"
+          />
+          <label class="auto-save-label" for="autoSaveToggle">
+            <span class="auto-save-inner"></span>
+            <span class="auto-save-switch"></span>
+          </label>
+          <span class="auto-save-text">自動保存</span>
+        </div>
+        <button id="undoButton">
+          元に戻す
+          <i class="bi bi-arrow-counterclockwise"></i>
+        </button>
+        <button id="redoButton">
+          やり直す
+          <i class="bi bi-arrow-clockwise"></i>
+        </button>
+        <button id="saveButton">
+          保存
+          <i class="bi bi-download"></i>
+        </button>
+        <input type="file" id="loadInput" accept=".txt" />
+        <button id="clearButton">
+          クリア
+          <i class="bi bi-trash"></i>
+        </button>
+      </div>
+    </div>
+    <!-- main end -->
+    <!-- footer -->
+    <footer class="footer">
+      <div class="contact-section">
+        <h4 class="contact-title">お問い合わせ</h4>
+        <p class="contact-text">本ツールの作成には生成AIを活用しています。</p>
+        <p class="contact-text">
+          ご意見、ご要望など、お気軽にお問い合わせください。
+        </p>
+        <p class="contact-info">
+          メールアドレス:
+          <a href="mailto:moshimizu7260@gmail.com" class="contact-link"
+            >moshimizu7260@gmail.com</a
+          >
+        </p>
+      </div>
+    </footer>
+
+    <script type="module" src="scripts/main.js"></script>
+  </body>
+  <!-- body end -->
+</html>
